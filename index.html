@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjita Singh Kushwaha - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark blue-gray background */
+            color: #E5E7EB; /* Light gray text */
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .accent-color {
+            color: #38bdf8; /* Light blue accent */
+        }
+        .bg-accent {
+            background-color: #38bdf8;
+        }
+        .border-accent {
+            border-color: #38bdf8;
+        }
+        .ring-accent:focus {
+            --tw-ring-color: #38bdf8;
+        }
+        .btn {
+            @apply px-6 py-3 rounded-lg font-semibold text-white transition-transform duration-300 ease-in-out transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-900;
+        }
+        .btn-primary {
+            @apply bg-accent hover:bg-sky-500 ring-accent;
+        }
+        .btn-secondary {
+            @apply bg-gray-700 hover:bg-gray-600 ring-gray-500;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-shadow duration-300">
+        <div class="container mx-auto px-6 py-4">
+            <nav class="flex items-center justify-between glass-effect rounded-lg p-4">
+                <a href="#" class="text-2xl font-bold tracking-wider">
+                    <span class="accent-color">A</span>SK
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="hover:accent-color transition-colors">About</a>
+                    <a href="#skills" class="hover:accent-color transition-colors">Skills</a>
+                    <a href="#projects" class="hover:accent-color transition-colors">Projects</a>
+                    <a href="#contact" class="hover:accent-color transition-colors">Contact</a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-effect mx-6 rounded-lg">
+            <div class="flex flex-col items-center space-y-4 py-4">
+                <a href="#about" class="block hover:accent-color transition-colors">About</a>
+                <a href="#skills" class="block hover:accent-color transition-colors">Skills</a>
+                <a href="#projects" class="block hover:accent-color transition-colors">Projects</a>
+                <a href="#contact" class="block hover:accent-color transition-colors">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6">
+
+        <!-- Hero Section -->
+        <section id="home" class="min-h-screen flex items-center justify-center text-center">
+            <div class="max-w-3xl">
+                <div class="relative inline-block mb-8">
+                    <img src="https://placehold.co/128x128/1f2937/38bdf8?text=AS" alt="Profile Picture" class="rounded-full w-32 h-32 border-4 border-gray-700 shadow-lg">
+                     <span class="absolute bottom-2 right-2 block h-6 w-6 rounded-full bg-green-500 border-2 border-gray-900 ring-4 ring-green-500/50"></span>
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Hi, I'm Arjita Singh Kushwaha</h1>
+                <p class="text-lg md:text-xl accent-color font-semibold mb-6">Data Scientist & Full-Stack Developer</p>
+                <p class="text-gray-400 max-w-xl mx-auto mb-8">
+                    I build beautiful, responsive, and user-friendly websites and applications. Turning complex problems into simple and elegant solutions is my passion.
+                </p>
+                <div class="flex justify-center gap-4">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 md:py-32">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">About Me</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mt-4 rounded"></div>
+            </div>
+            <div class="grid md:grid-cols-5 gap-10 items-center">
+                <div class="md:col-span-2">
+                    <div class="p-2 glass-effect rounded-lg">
+                        <img src="https://placehold.co/600x600/1f2937/e5e7eb?text=Developer" alt="About me" class="rounded-lg shadow-xl w-full">
+                    </div>
+                </div>
+                <div class="md:col-span-3">
+                    <h3 class="text-2xl font-semibold mb-4">Crafting Digital Experiences</h3>
+                    <p class="text-gray-400 mb-4">
+                        Hello! I'm Arjita, a developer based in Bhopal, India. My journey into web development and data science is driven by a curiosity for how things work and how data can tell a story. I've had the privilege of building software and enhancing enterprise-level applications during my internship at Tata Consultancy Services.
+                    </p>
+                    <p class="text-gray-400 mb-4">
+                        My focus is on creating accessible, high-performing, and aesthetically pleasing digital products. I believe that a good user experience is paramount, and I strive to achieve that in every project I work on.
+                    </p>
+                     <p class="text-gray-400">
+                        When I'm not coding, you can find me exploring the latest tech trends or contributing to open-source projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 md:py-32">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">My Tech Stack</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mt-4 rounded"></div>
+            </div>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-6 text-center">
+                <!-- Skill Card -->
+                <div class="glass-effect p-6 rounded-lg hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="h-12 w-12 mx-auto mb-3 text-sky-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 4.5l7.5 7.5-7.5 7.5m-6-15l7.5 7.5-7.5 7.5" /></svg>
+                    <h3 class="font-semibold">Python</h3>
+                </div>
+                <!-- Skill Card -->
+                <div class="glass-effect p-6 rounded-lg hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="h-12 w-12 mx-auto mb-3 text-yellow-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+                    <h3 class="font-semibold">Java</h3>
+                </div>
+                <!-- Skill Card -->
+                <div class="glass-effect p-6 rounded-lg hover:-translate-y-2 transition-transform duration-300">
+                     <svg class="h-12 w-12 mx-auto mb-3 text-green-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" /></svg>
+                    <h3 class="font-semibold">Vue.js</h3>
+                </div>
+                 <!-- Skill Card -->
+                <div class="glass-effect p-6 rounded-lg hover:-translate-y-2 transition-transform duration-300">
+                     <svg class="h-12 w-12 mx-auto mb-3 text-blue-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" /></svg>
+                    <h3 class="font-semibold">Flask</h3>
+                </div>
+                 <!-- Skill Card -->
+                <div class="glass-effect p-6 rounded-lg hover:-translate-y-2 transition-transform duration-300">
+                    <svg class="h-12 w-12 mx-auto mb-3 text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10m16-5H4m16 0l-3.42-3.42M20 12l-3.42 3.42" /></svg>
+                    <h3 class="font-semibold">SQL</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 md:py-32">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">Featured Projects</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mt-4 rounded"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="glass-effect rounded-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Project+One" alt="Project 1" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">LifeSkills App for Children</h3>
+                        <p class="text-gray-400 mb-4">A web app to enhance life skills learning for children with parental tracking and GenAI modules.</p>
+                        <div class="flex gap-4">
+                            <a href="https://github.com/Arjitakushwah" target="_blank" class="btn btn-secondary text-sm py-2 px-4">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="glass-effect rounded-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Project+Two" alt="Project 2" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Sarthak Krishi Platform</h3>
+                        <p class="text-gray-400 mb-4">A smart agriculture platform offering crop/fertilizer recommendations, news, and weather updates.</p>
+                        <div class="flex gap-4">
+                             <a href="https://github.com/Arjitakushwah" target="_blank" class="btn btn-secondary text-sm py-2 px-4">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="glass-effect rounded-lg overflow-hidden group">
+                    <img src="https://placehold.co/600x400/1f2937/38bdf8?text=Project+Three" alt="Project 3" class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Music Streaming App</h3>
+                        <p class="text-gray-400 mb-4">A music streaming web app built with Vue.js, Flask, SQLite, Redis, and Celery for background tasks.</p>
+                        <div class="flex gap-4">
+                             <a href="https://github.com/Arjitakushwah" target="_blank" class="btn btn-secondary text-sm py-2 px-4">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 md:py-32">
+             <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">Get In Touch</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mt-4 rounded"></div>
+            </div>
+            <div class="max-w-xl mx-auto text-center">
+                <p class="text-gray-400 mb-8">
+                    I'm currently open to new opportunities and collaborations. Whether you have a question or just want to say hi, my inbox is always open. I'll get back to you as soon as possible!
+                </p>
+                <a href="mailto:arjitakushwah@gmail.com" class="btn btn-primary text-lg">Say Hello</a>
+                
+                <div class="flex justify-center gap-6 mt-12">
+                    <a href="https://github.com/Arjitakushwah" target="_blank" class="text-gray-400 hover:accent-color transition-colors" aria-label="GitHub">
+                        <svg class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/arjita-singh-kushwaha-4516151b3" target="_blank" class="text-gray-400 hover:accent-color transition-colors" aria-label="LinkedIn">
+                        <svg class="h-8 w-8" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-800">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>&copy; 2025 Arjita Singh Kushwaha. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
+        mobileMenuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Add shadow to header on scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                header.classList.add('shadow-lg', 'glass-effect');
+            } else {
+                header.classList.remove('shadow-lg', 'glass-effect');
+            }
+        });
+    </script>
+</body>
+</html>
+
